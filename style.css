@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    font-weight: 500;
+    background-color: #D3D3D3;
+}
+.boxes, .search-container{
+    padding-top: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+.box{
+    border: 2px solid #D3D3D3;
+    height: 4rem;
+    width: 4rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.search-container{
+    gap: 1rem;   
+}
+input, .btn{
+    padding: 0.3rem 1rem;
+}
